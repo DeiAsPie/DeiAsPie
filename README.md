@@ -1,7 +1,18 @@
-# Hi there 👋
-| Signal | About Me |
-|-------|----------|
-| <img width="596" height="596" alt="20a967cf-04ef-4f41-a7c5-294da74f9936" src="https://github.com/user-attachments/assets/ed4d3cac-fdd5-46a6-9cc1-13f7f241b425" /> | <br> 📫 How to reach me: [Signal](https://signal.me/#eu/wnMYTNtNQ3FetbthOQzkOGQKtqWJU5Bb5LHHmmhdo3-i9Ts59hlI1pxu1pZGr2rN)<br> 🔭 I’m currently working on Improving my development skills<br> 🌱 I’m currently learning System Performance<br> 👯 I’m looking to collaborate on Freelance and OSS projects<br> 🤔 I’m looking for help with progressing in my career<br> 💬 Ask me about Code and Security<br> |
+# Swaraj Prajapati
 
+**Python back-end engineer** - 4 years - India - open to relocation (needs visa sponsorship)
 
+## What I did at work
+- Built an AI agent that reads identity documents for hotel check-in: 75% lower verification cost (Python, FastAPI, Gemini on Vertex AI, AWS).
+- Cut an AWS bill by half: ARM-based EC2 instances, a load balancer and newer storage.
+- Worked on a system that creates exam papers in bulk at hundreds of requests per second.
 
+## Stack
+Python (FastAPI, Django, Flask, Celery) - PostgreSQL - Redis - AWS - Docker - GitHub Actions - pytest
+
+## Public work
+- [Privacy and security recommendations site](https://deiaspie.github.io/) ([code](https://github.com/DeiAsPie/DeiAsPie.github.io)): Hugo and Tailwind CSS, with tests and audits in GitHub Actions.
+- [pr-sections-check](https://github.com/DeiAsPie/pr-sections-check): a GitHub Action that fails a pull request when its body lacks required headings.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/DeiAsPie) - [Signal](https://signal.me/#eu/wnMYTNtNQ3FetbthOQzkOGQKtqWJU5Bb5LHHmmhdo3-i9Ts59hlI1pxu1pZGr2rN)
