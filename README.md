@@ -1,5 +1,3 @@
-# Swaraj Prajapati
-
 **Python back-end engineer** - 4 years - India - open to relocation (needs visa sponsorship)
 
 ## What I did at work
