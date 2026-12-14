@@ -1,4 +1,4 @@
-**Python back-end engineer** - 4 years - India - open to relocation (needs visa sponsorship)
+**Python back-end engineer** - 4 years - India - open to remote work or relocation (relocation needs visa sponsorship)
 
 ## What I did at work
 - Built an AI agent that reads identity documents for hotel check-in: 75% lower verification cost (Python, FastAPI, Gemini on Vertex AI, AWS).
