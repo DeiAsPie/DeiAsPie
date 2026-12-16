@@ -1,0 +1,3 @@
+[tasks.check]
+description = "Verification gate: this repo holds only a profile README, so check it for trailing whitespace"
+run = "! git grep --line-number --extended-regexp '[[:space:]]+$' -- README.md"
